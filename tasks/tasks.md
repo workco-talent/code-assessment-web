@@ -18,7 +18,7 @@ Replace our use of React Context with the state management library of your choic
 1. Fetch products on app load via `products` GraphQL resolver or `/products` endpoint
 2. Calculate cart totals via `cart` GraphQL resolver or `/cart` endpoint
 
-See https://github.com/workco/code-assessment-api for more API documentation.
+See https://github.com/workco-talent/code-assessment-api for more API documentation.
 
 Requirements:
 
